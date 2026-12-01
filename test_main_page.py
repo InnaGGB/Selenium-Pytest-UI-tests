@@ -1,6 +1,6 @@
 import pytest
-from .pages.basket_page import BasketPage
-from .pages.main_page import MainPage
+from pages.basket_page import BasketPage
+from pages.main_page import MainPage
 
 LINK = "http://selenium1py.pythonanywhere.com/"
 
