@@ -4,8 +4,6 @@ on:
   push:
     branches: [main]
   pull_request:
-  schedule:
-    - cron: "0 6 * * 1"   # every Monday, catches changes on the demo site
   workflow_dispatch:       # manual "Run workflow" button
 
 permissions:
