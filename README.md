@@ -10,7 +10,7 @@ Target site: http://selenium1py.pythonanywhere.com/
 
 - Python 3.13, pytest, Selenium 4
 - Page Object pattern (`pages/`: base, main, login, product, basket)
-- GitHub Actions: headless Chrome run on every push and pull request, plus a weekly scheduled run; the HTML report is attached to each run as an artifact
+- GitHub Actions: headless Chrome run on every push and pull request; the HTML report is attached to each run as an artifact
 
 ## Run locally
 
